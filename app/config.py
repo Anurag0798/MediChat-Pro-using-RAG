@@ -1,0 +1,1 @@
+EURI_API_KEY="Your_EURI_API_key"
